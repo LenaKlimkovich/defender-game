@@ -1,0 +1,34 @@
+{
+  "name": "defender-game",
+  "version": "1.0.0",
+  "description": "Browser based game",
+  "keywords": [
+    "game"
+  ],
+  "homepage": "https://github.com/LenaKlimkovich/npm-package#readme",
+  "bugs": {
+    "url": "https://github.com/LenaKlimkovich/npm-package/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LenaKlimkovich/npm-package.git"
+  },
+  "license": "ISC",
+  "author": "Lena Klimkovich",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "babel src -d dist",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.6",
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.0",
+    "eslint": "^8.57.1"
+  },
+  "dependencies": {
+    "core-js": "^3.48.0"
+  }
+}
